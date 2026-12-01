@@ -71,6 +71,14 @@ h2,h3{margin:0;font-weight:800;color:var(--text)}h2{font-size:24px;margin-top:6p
 .mute{color:var(--mute);font-size:12px}.center{text-align:center}.mono{font-family:var(--mono);color:var(--gold)}
 
 .sand{background:var(--sand);border:1px solid var(--line);border-radius:16px;padding:12px;display:block}.sand b{display:block;font-size:16px;margin-top:2px;color:var(--text)}
+.dirbox{display:flex!important;gap:12px;align-items:center}
+.dirbox.up{border-color:rgba(34,197,94,.35)}.dirbox.dn{border-color:rgba(239,68,68,.35)}
+.dir-ico{flex:none;display:inline-flex;align-items:center;justify-content:center}
+.dir-ico.up{background:#22A653;box-shadow:0 0 0 4px rgba(34,197,94,.14)}
+.dir-ico.dn{background:#E23A3A;box-shadow:0 0 0 4px rgba(239,68,68,.14)}
+.dir-w{font-size:22px;font-weight:800;letter-spacing:.02em}.dir-s{font-size:13px;font-weight:600;color:var(--text);margin-left:8px}
+.dirbox.up .dir-w,.hdir.up{color:#22C55E}.dirbox.dn .dir-w,.hdir.dn{color:#EF4444}
+.hdir{display:inline-flex;align-items:center;gap:8px;font-weight:700}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 
 .pills{display:flex;gap:10px;justify-content:center;margin-top:12px}
@@ -256,15 +264,22 @@ function ic(name, s){
   s = s || 20;
   return '<i data-lucide="' + name + '" style="width:' + s + 'px; height:' + s + 'px; stroke-width:1.8px;"></i>';
 }
-
+/* BUY / SELL: значок направления (зелёный вверх / красный вниз) */
+function dirUp(k){ return k == "buy" || k == "📈"; }
+function dirIco(k, s){
+  var up = dirUp(k); s = s || 22; var box = Math.round(s * 2);
+  var p = up ? '<path d="M7 17L17 7"/><path d="M8 7h9v9"/>' : '<path d="M7 7l10 10"/><path d="M17 8v9H8"/>';
+  return '<span class="dir-ico ' + (up ? 'up' : 'dn') + '" style="width:' + box + 'px;height:' + box + 'px;border-radius:' + Math.round(box * 0.27) + 'px"><svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg></span>';
+}
+function dirLabel(k){ return (S.lang == "en" ? MOODS_EN : MOODS_RU)[dirUp(k) ? 0 : 1][1]; }
 var MOODS_RU = [
-  ["📈","LONG (Бычий)","Высокая вероятность движения вверх. Ищите точки входа на ретесте."],
-  ["📉","SHORT (Медвежий)","Давление продавцов преобладает. Возможно падение актива."],
+["buy","BUY (Купить / Рост)","Высокая вероятность движения вверх. Ищите точки входа на ретесте."],
+  ["sell","SELL (Продать / Падение)","Давление продавцов преобладает. Возможно падение актива."],
 ];
 
 var MOODS_EN = [
-  ["📈","LONG (Bullish)","High probability of upward movement. Look for retest entries."],
-  ["📉","SHORT (Bearish)","Selling pressure dominates. Markdown expected."],
+["buy","BUY (Rise)","High probability of upward movement. Look for retest entries."],
+["sell","SELL (Fall)","Selling pressure dominates. Markdown expected."],
 ];
 
 var I18N = {
@@ -1234,7 +1249,7 @@ function R(){
       h+='<div><div class="mute">'+t("setupTitle")+'</div><h3 class="h-ico" style="margin-top:6px">'+iconFor(S.r.a, 28)+'<span>'+esc(disp(S.r.a))+'</span></h3></div>';
       h+='<div class="tag">'+S.r.tf+'</div>';
       h+='</div>';
-      h+='<div class="sand"><span>'+S.r.m[0]+' '+S.r.m[1]+'</span><b style="font-size:13px;margin-top:6px;font-weight:500;color:var(--mute);">'+S.r.m[2]+'</b></div>';
+      h+='<div class="sand dirbox '+(dirUp(S.r.m[0])?'up':'dn')+'">'+dirIco(S.r.m[0],22)+'<span style="display:block;min-width:0"><span><span class="dir-w">'+S.r.m[1].split(" ")[0]+'</span><span class="dir-s">'+S.r.m[1].split(" ").slice(1).join(" ")+'</span></span><b style="font-size:12px;margin-top:4px;font-weight:500;color:var(--mute);line-height:1.35">'+S.r.m[2]+'</b></span></div>';
       h+='<div class="two">';
       h+='<div class="sand"><span>'+t("prob")+'</span><b>'+S.r.p+'%</b></div>';
       h+='<div class="sand"><span>'+t("sigStrength")+'</span><b>'+(S.r.p>=40?t("strongSig"):t("weakSig"))+'</b></div>';
@@ -1274,7 +1289,7 @@ function R(){
         h+='<span class="tag s">'+item.tf+'</span>';
         h+='</div>';
         h+='<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:13px;">';
-        h+='<span class="mono">'+item.m[0]+' '+item.m[1]+'</span>';
+        h+='<span class="hdir '+(dirUp(item.m[0])?'up':'dn')+'">'+dirIco(item.m[0],11)+dirLabel(item.m[0])+'</span>';
         h+='<span class="chip '+(item.st=="ok"?"ok":"bad")+'">'+(item.st=="ok"?t("inWork"):t("skipped"))+'</span>';
         h+='</div>';
         h+='</div>';
