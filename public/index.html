@@ -222,6 +222,41 @@ nav .c{margin-top:-26px;color:var(--mute)}nav .c.on{color:var(--gold)}nav .c i.n
 .list-item .fav-btn:active{transform:scale(.8)}
 .list-item .fav-btn.on{color:var(--gold)}.list-item .fav-btn.on svg{fill:currentColor}
 
+/* Экран результата сигнала + кнопка (стиль «Спокойнее и чище») */
+.sigcard{border-radius:24px;box-shadow:none;border-color:rgba(255,255,255,.08)}
+.sigcard:hover{transform:none;box-shadow:none;border-color:rgba(255,255,255,.08)}
+.sig-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sig-top h3{font-size:19px;min-width:0}
+.sig-name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sig-tf{flex:none;font-size:12px;font-weight:700;color:var(--mute);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:3px 10px}
+.sig-hero{display:flex;gap:14px;align-items:center;border-radius:20px;padding:16px;margin-top:14px}
+.sig-hero.up{background:linear-gradient(135deg,rgba(34,197,94,.20),rgba(34,197,94,.05))}
+.sig-hero.dn{background:linear-gradient(135deg,rgba(239,68,68,.20),rgba(239,68,68,.05))}
+.sig-hero .dir-ico{border-radius:50%!important;box-shadow:none}
+.sig-w{font-size:30px;font-weight:900;letter-spacing:.02em;line-height:1}
+.sig-hero.up .sig-w{color:#4ADE80}.sig-hero.dn .sig-w{color:#F87171}
+.sig-t{font-size:14px;font-weight:600;margin-top:5px}
+.sig-dsc{font-size:13px;color:var(--mute);line-height:1.45;margin-top:12px}
+.sig-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.sig-stat{background:rgba(255,255,255,.04);border-radius:16px;padding:12px 14px;min-width:0}
+.sig-k{font:700 11px system-ui;letter-spacing:.09em;color:var(--mute);text-transform:uppercase}
+.sig-v{font-size:22px;font-weight:800;margin-top:6px}
+.sig-bar{height:5px;border-radius:5px;background:rgba(255,255,255,.1);margin-top:8px;overflow:hidden}
+.sig-bar i{display:block;height:100%;background:var(--gold);border-radius:5px;transition:width 1s linear}
+.sig-segs{display:flex;gap:4px;margin-top:12px}
+.sig-segs i{flex:1;height:5px;border-radius:5px;background:var(--gold)}
+.sig-segs i.o{background:rgba(255,255,255,.1)}
+.sig-val{display:flex;justify-content:space-between;align-items:center;margin-top:16px;font-size:13px;color:var(--mute)}
+.sig-val b{font:700 14px var(--mono);color:var(--text)}
+.sig-act{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;margin-top:14px}
+.sig-act .btn{padding:15px;font-size:15px}
+.sigcard .btn{background:var(--gold);box-shadow:none}
+.sigcard .btn:hover{box-shadow:none}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid rgba(255,255,255,.14);box-shadow:none}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold);box-shadow:none}
+.sig-go{height:58px;font-size:16px;font-weight:800;background:var(--gold);box-shadow:none}
+.sig-go:hover{box-shadow:none}
+  
 /* MODALS */
 .modal-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(11, 20, 16, 0.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;justify-content:center;align-items:center;padding:16px;z-index:100;}
 .modal-overlay.active{display:flex;}
@@ -294,10 +329,10 @@ var I18N = {
     promoTitle: "—", promoSub: "—",
     marketOpen: "Основной рынок", marketOtc: "OTC РЫНОК", tfTitle: "Выбор таймфрейма", searchPlaceholder: "Поиск...",
     analyzing: "Анализируем ликвидность…", setupTitle: "Институциональный сетап", asset: "Актив", timeframe: "Таймфрейм",
-    prob: "Вероятность отработки", sigStrength: "Сила сигнала", weakSig: "слабая", strongSig: "сильная",
+    prob: "Индикатор", sigStrength: "Сила", weakSig: "слабая", strongSig: "сильная",
     riskTitle: "Риск-предупреждение", riskDesc: "Сила сигнала низкая (<40%). Воздержитесь от входа в сделку или смените параметры анализа.",
     dirTitle: "Направление:", sigValid: "Сигнал действителен", take: "Взять в работу", skip: "Пропустить",
-    idleHint: "Выберите актив и таймфрейм для формирования сигнала", avgWinrate: "Средний винрейт сегодня", getSignalBtn: "Get Signal",
+    idleHint: "Выберите актив и таймфрейм для формирования сигнала", avgWinrate: "Средний винрейт сегодня", getSignalBtn: "Получить сигнал",
     proCardTitle: "Andromeda AI PRO", proCardDesc: "После регистрации и пополнения вы получаете доступ в закрытое VIP комьюнити трейдеров.", footerHint: "Andromeda AI: Больше, чем ИИ. Это переворот.",
     histTitle: "История сетапов", histEmpty: "История пока пуста. Запросите первый сигнал.", inWork: "в работе", skipped: "пропущен",
     aiTitle: "AI-Помощник", aiWelcome: "Привет! Это чат Andromeda AI", aiPlaceholder: "Задайте вопрос аналитику…", send: "Отправить",
@@ -402,7 +437,7 @@ var I18N = {
     promoTitle: "—", promoSub: "—",
     marketOpen: "Regular market", marketOtc: "OTC MARKET", tfTitle: "Timeframe Selection", searchPlaceholder: "Search...",
     analyzing: "Analyzing liquidity…", setupTitle: "Institutional Setup", asset: "Asset", timeframe: "Timeframe",
-    prob: "Win Probability", sigStrength: "Signal Strength", weakSig: "weak", strongSig: "strong",
+    prob: "Indicator", sigStrength: "Strength", weakSig: "weak", strongSig: "strong",
     riskTitle: "Risk Warning", riskDesc: "Signal strength is low (<40%). Refrain from entering a trade or change analysis parameters.",
     dirTitle: "Direction:", sigValid: "Signal is valid", take: "Take Trade", skip: "Skip",
     idleHint: "Select an asset and timeframe to generate a signal", avgWinrate: "Average winrate today", getSignalBtn: "Get Signal",
@@ -801,7 +836,7 @@ function runSignal(){
       S.t--;
       if(S.t<=0){clearInterval(S.tm);S.t=0}
       var e=$("tt");
-      if(e){e.textContent="00:"+("0"+S.t).slice(-2)+"/00:15"}
+      if(e){e.textContent="00:"+("0"+S.t).slice(-2)}var eb=$("ttb");if(eb){eb.style.width=Math.round(S.t/15*100)+"%"}
       if(S.t==0)R()
     },1000)
   },2500)
@@ -1227,7 +1262,7 @@ function R(){
       h+='<div class="ring" style="--p:'+dailyWin+'"><span>'+dailyWin+'%</span></div>';
       h+='</div>';
 
-      h+='<button class="btn" style="margin-top:12px;" onclick="start()">'+t("getSignalBtn")+'</button>';
+      h+='<button class="btn sig-go" style="margin-top:12px;" onclick="start()">'+t("getSignalBtn")+'</button>';
       if(gated){
         var gDep = S.registered;
         h+='</div><div class="gate-overlay">'+ic("lock", 26)
@@ -1244,26 +1279,28 @@ function R(){
       h+='<div class="mute" style="margin-top:6px;">'+esc(disp(S.asset))+' / '+S.tf+'</div>';
       h+='</div>';
     }else if(S.ph=="res" && S.r){
-      h+='<div class="card big" style="margin-top:12px;">';
-      h+='<div style="display:flex;justify-content:space-between;align-items:center;">';
-      h+='<div><div class="mute">'+t("setupTitle")+'</div><h3 class="h-ico" style="margin-top:6px">'+iconFor(S.r.a, 28)+'<span>'+esc(disp(S.r.a))+'</span></h3></div>';
-      h+='<div class="tag">'+S.r.tf+'</div>';
-      h+='</div>';
-      h+='<div class="sand dirbox '+(dirUp(S.r.m[0])?'up':'dn')+'">'+dirIco(S.r.m[0],22)+'<span style="display:block;min-width:0"><span><span class="dir-w">'+S.r.m[1].split(" ")[0]+'</span><span class="dir-s">'+S.r.m[1].split(" ").slice(1).join(" ")+'</span></span><b style="font-size:12px;margin-top:4px;font-weight:500;color:var(--mute);line-height:1.35">'+S.r.m[2]+'</b></span></div>';
-      h+='<div class="two">';
-      h+='<div class="sand"><span>'+t("prob")+'</span><b>'+S.r.p+'%</b></div>';
-      h+='<div class="sand"><span>'+t("sigStrength")+'</span><b>'+(S.r.p>=40?t("strongSig"):t("weakSig"))+'</b></div>';
+      var rUp = dirUp(S.r.m[0]);
+      var rWord = S.r.m[1].split(" ")[0];
+      var rSub = S.r.m[1].split(" ").slice(1).join(" ").replace(/^\(|\)$/g, "");
+      var rSeg = S.r.p >= 70 ? 3 : (S.r.p >= 40 ? 2 : 1);
+      var rT = Math.max(0, S.t || 0);
+      h+='<div class="card sigcard" style="margin-top:12px;">';
+      h+='<div class="sig-top"><h3 class="h-ico">'+iconFor(S.r.a, 28)+'<span class="sig-name">'+esc(disp(S.r.a))+'</span></h3><span class="sig-tf">'+S.r.tf+'</span></div>';
+      h+='<div class="sig-hero '+(rUp?'up':'dn')+'">'+dirIco(S.r.m[0], 26)+'<div style="min-width:0"><div class="sig-w">'+rWord+'</div><div class="sig-t">'+rSub+'</div></div></div>';
+      h+='<div class="sig-dsc">'+S.r.m[2]+'</div>';
+      h+='<div class="sig-stats">';
+      h+='<div class="sig-stat"><div class="sig-k">'+t("prob")+'</div><div class="sig-v">'+S.r.p+'%</div><div class="sig-bar"><i style="width:'+S.r.p+'%"></i></div></div>';
+      h+='<div class="sig-stat"><div class="sig-k">'+t("sigStrength")+'</div><div class="sig-v">'+(S.r.p>=40?t("strongSig"):t("weakSig"))+'</div><div class="sig-segs">'+(rSeg>=1?'<i></i>':'<i class="o"></i>')+(rSeg>=2?'<i></i>':'<i class="o"></i>')+(rSeg>=3?'<i></i>':'<i class="o"></i>')+'</div></div>';
       h+='</div>';
       if(S.r.p < 40){
-        h+='<div class="rec"><b>'+t("riskTitle")+'</b> '+t("riskDesc")+'</div>';
+        h+='<div class="rec" style="margin-top:14px"><b>'+t("riskTitle")+'</b> '+t("riskDesc")+'</div>';
       }
-      h+='<div class="sp" style="font-size:12px;color:var(--mute);margin-top:4px;"><span>'+t("sigValid")+'</span><span id="tt" class="mono">00:15/00:15</span></div>';
-      
-      h+='<div class="two" style="margin-top:8px;">';
+      h+='<div class="sig-val"><span>'+t("sigValid")+'</span><b id="tt">00:'+("0"+rT).slice(-2)+'</b></div>';
+      h+='<div class="sig-bar" style="margin-top:8px"><i id="ttb" style="width:'+Math.round(rT/15*100)+'%"></i></div>';
+      h+='<div class="sig-act">';
       h+='<button class="btn" onclick="decide(\'ok\')">'+t("take")+'</button>';
-      h+='<button class="btn danger" onclick="decide(\'skip\')">'+t("skip")+'</button>';
+      h+='<button class="btn ghost" onclick="decide(\'skip\')">'+t("skip")+'</button>';
       h+='</div>';
-
       h+='</div>';
     }
 
