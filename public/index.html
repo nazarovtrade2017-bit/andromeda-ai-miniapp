@@ -797,7 +797,7 @@ function getDailyWinrate() {
 
 function toast(msg){var e=$("ts");e.textContent=msg;e.style.display="block";clearTimeout(S.tt);S.tt=setTimeout(function(){e.style.display="none"},Math.max(1800,Math.min(4500,String(msg).length*55)))}
 
-function reset(){clearInterval(S.tm);S.ph="idle";S.r=null}
+function reset(){var wasRes=(S.ph=="res");clearInterval(S.tm);S.ph="idle";S.r=null;if(wasRes)R()}
 
 function start(){
   if(S.busy) return;
