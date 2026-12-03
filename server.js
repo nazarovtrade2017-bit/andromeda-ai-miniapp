@@ -7,6 +7,7 @@ import * as h from './lib/handlers.js';
 import { renderAdmin } from './lib/admin.js';
 import { spStatus } from './lib/sp.js';
 import { spFindContact, contactIdOf, spPush } from './lib/spApi.js';
+import { adminAction } from './lib/adminActions.js';
 
 const config = loadConfig();
 
@@ -96,6 +97,19 @@ app.get('/admin', async (req, res) => {
   // Передаем req.query в renderAdmin, чтобы работали вкладки и параметры
   const adminHtml = await renderAdmin(ctx.db, req.query);
   res.type('html').send(adminHtml);
+});
+
+// --- Admin actions (ручное управление пользователями; тот же ADMIN_KEY, ключ в заголовке x-admin-key) ---
+app.post('/admin/api/action', async (req, res) => {
+  const given = Buffer.from(String(req.get('x-admin-key') ?? ''));
+  const want = Buffer.from(config.adminKey);
+  if (!want.length || given.length !== want.length || !crypto.timingSafeEqual(given, want)) return res.sendStatus(403);
+  try {
+    sendJson(res, await adminAction(ctx, req.body));
+  } catch (err) {
+    console.error('admin action error:', err);
+    res.status(500).json({ error: 'server' });
+  }
 });
 
 // --- Demo helper (only when ENABLE_DEMO_TOOLS=1): put a user back to "new" to replay the funnel on stage ---
