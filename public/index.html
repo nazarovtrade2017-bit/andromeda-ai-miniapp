@@ -320,7 +320,7 @@ var MOODS_EN = [
 var I18N = {
   ru: {
     navEnergy: "Энергия", energyUnit: "сигналов", energyEmpty: "Пополните, чтобы продолжить", energyUntil: "Безлимит до {d}",
-    energyBalance: "Ваш баланс", energyRule1: "1 сигнал = 1 ⚡", energyRule2: "1 ⚡ = ${price}. Пополните на любую сумму — энергия начислится пропорционально.",
+    energyBalance: "Ваш баланс", energyRule1: "1 сигнал = 1 ⚡", energyFree: "Платить нам не нужно. Вы пополняете свой счёт в PocketOption и торгуете, а за пополнение получаете энергию.", energyRule2: "1 ⚡ = ${price}. Энергия начисляется пропорционально сумме пополнения.",
     energyUnl30: "Безлимит 30 дней", energyTopUpTo: "Пополнить на ${usd}", energyTopUpBtn: "Пополнить энергию", freeToday: "Бесплатные сегодня",
     gateEnTitle: "Энергия закончилась", gateEnSub: "Купите энергию, чтобы получать сигналы дальше. Бесплатные сигналы обновятся завтра.",
     navProfile: "Профиль", navHistory: "История", navSignals: "Сигналы", navAi: "Помощник", navSupport: "Поддержка",
@@ -432,7 +432,7 @@ var I18N = {
   },
  en:{
     navEnergy: "Energy", energyUnit: "signals", energyEmpty: "Top up to continue", energyUntil: "Unlimited until {d}",
-    energyBalance: "Your balance", energyRule1: "1 signal = 1 ⚡", energyRule2: "1 ⚡ = ${price}. Top up any amount — energy is credited proportionally.",
+    energyBalance: "Your balance", energyRule1: "1 signal = 1 ⚡", energyFree: "You don't pay us. You top up your own PocketOption account and trade, and you get energy for the deposit.", energyRule2: "1 ⚡ = ${price}. Energy is credited in proportion to the deposit.",
     energyUnl30: "Unlimited 30 days", energyTopUpTo: "Top up ${usd}", energyTopUpBtn: "Top up energy", freeToday: "Free today",
     gateEnTitle: "Out of energy", gateEnSub: "Buy energy to keep getting signals. Free signals reset tomorrow.",
     navProfile: "Profile", navHistory: "History", navSignals: "Signals", navAi: "Assistant", navSupport: "Support",
@@ -1423,7 +1423,8 @@ function R(){
       +'<div style="font:900 44px/1.1 ui-monospace,Menlo,Consolas,monospace;color:#D4AF37">'+ic("zap", 30)+' '+big+'</div>'
       +(S.unlimited ? '<div class="mute">'+tp("energyUntil", {d: fmtD(S.unlimitedUntil)})+(S.energy>0 ? ' · +'+S.energy+' ⚡' : '')+'</div>' : '')+'</div>';
     h+='<div style="margin:14px 0 8px;text-align:center"><div style="font-weight:700;font-size:15px">'+t("energyRule1")+'</div>'
-      +'<div class="mute" style="margin-top:4px;font-size:13px;line-height:1.45">'+tp("energyRule2", {price: (1/per).toFixed(2)})+'</div></div>';
+      +'<div class="mute" style="margin-top:4px;font-size:13px;line-height:1.45">'+t("energyFree")+'</div>'
+      +'<div class="mute" style="margin-top:6px;font-size:12px;line-height:1.4;opacity:.8">'+tp("energyRule2", {price: (1/per).toFixed(2)})+'</div></div>';
     TIERS.forEach(function(x, i){
       var on = S.pick === i;
       h+='<button role="radio" aria-checked="'+on+'" onclick="hap(\'s\');S.pick='+i+';R()" '
