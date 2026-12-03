@@ -319,6 +319,10 @@ var MOODS_EN = [
 
 var I18N = {
   ru: {
+    navEnergy: "Энергия", energyUnit: "сигналов", energyEmpty: "Пополните, чтобы продолжить", energyUntil: "Безлимит до {d}",
+    energyBalance: "Ваш баланс", energyRule: "1 сигнал = 1 ⚡. 1 ⚡ = ${price}. Пополните на любую сумму — энергия начислится пропорционально.",
+    energyUnl30: "Безлимит 30 дней", energyTopUpTo: "Пополнить на ${usd}", energyTopUpBtn: "Пополнить энергию", freeToday: "Бесплатные сегодня",
+    gateEnTitle: "Энергия закончилась", gateEnSub: "Купите энергию, чтобы получать сигналы дальше. Бесплатные сигналы обновятся завтра.",
     navProfile: "Профиль", navHistory: "История", navSignals: "Сигналы", navAi: "Помощник", navSupport: "Поддержка",
     myProfile: "Мой профиль", subscription: "Подписка", notReg: "Не зарегистрирован",
     stTotal: "Всего", stTaken: "Взято", stSkipped: "Пропущено",
@@ -348,7 +352,7 @@ var I18N = {
     modal3Desc: "Калькуляция паттернов: Andromeda AI активирована",
     modal3Item1: "3 бесплатных сигнала",
     modal3Item2: "После регистрации на PocketOption — 1 сигнал в день",
-    modal3Item3: "Безлимит после первого пополнения",
+    modal3Item3: "Энергия за пополнение: чем больше сумма, тем больше сигналов",
     modal3Next: "Как это работает? &rarr;",
     modal4Title: "Как это работает? 🤝",
     modal4Desc: "И что записывается",
@@ -368,16 +372,16 @@ var I18N = {
     modal6Submit: "Отправить на проверку &rarr;",
     modalContactSupport: "Связаться с поддержкой",
     modal7Title: "Регистрация успешна! ✅",
-    modal7Desc: "Аккаунт подтверждён. У вас 1 бесплатный сигнал в день. После пополнения откроется полный доступ с безлимитными сигналами.",
+    modal7Desc: "Аккаунт подтверждён. У вас 1 бесплатный сигнал в день. Пополните счёт — получите энергию для дополнительных сигналов.",
     modal7MinDep: "Минимальный депозит:",
     modal7Bonus: "—",
     modal7DepBtn: "$ Пополнить баланс",
     modal7CheckBtn: "Проверить баланс",
     quotaLeft: "Бесплатных попыток:",
-    gateTitle: "Бесплатные сигналы закончились. Зарегистрируйтесь на PocketOption и пополните баланс — откроется безлимит",
+    gateTitle: "Бесплатные сигналы закончились. Зарегистрируйтесь на PocketOption — после регистрации 1 бесплатный сигнал в день",
     gateSub: "Регистрация на PocketOption занимает около минуты. Лимит без регистрации обновится завтра.",
     accTitleFree: "Бесплатные сигналы",
-    accDescFree: "3 бесплатных сигнала. После регистрации и пополнения - безлимит.",
+    accDescFree: "3 бесплатных сигнала. После регистрации — 1 бесплатный сигнал в день, а за пополнение — Энергия.",
     accTitleReg: "Регистрация подтверждена",
     accDescReg: "Сигналы без ограничений открыты. Для комфортной торговли пополните депозит от 11$",
     accTitleDep: "Депозит подтверждён",
@@ -394,8 +398,8 @@ var I18N = {
     statusUpdated: "Статус обновлён",
     statusSame: "Изменений пока нет",
     regOkTitle: "Регистрация успешна ✅",
-    regOkDesc: "Сегодня у вас осталось сигналов: {n} из {m}. После пополнения откроется полный доступ с безлимитными сигналами.",
-    depNeedDesc: "Бесплатные сигналы на сегодня закончились. После пополнения откроется полный доступ с безлимитными сигналами.",
+    regOkDesc: "Сегодня у вас осталось бесплатных сигналов: {n} из {m}.",
+    depNeedDesc: "Бесплатные сигналы на сегодня закончились. Пополните энергию.",
     depOffer: "Минимальный депозит для доступа к сигналам — ${min} USD.",
     depTopUp: "Пополнить счёт",
     depCheckBtn: "Я пополнил — проверить",
@@ -404,8 +408,8 @@ var I18N = {
     quotaUnlimited: "Безлимитные сигналы",
     gateDepTitle: "Бесплатные сигналы на сегодня закончились",
     gateDepSub: "Пополните счёт — откроется полный доступ с безлимитными сигналами.",
-    modal8Title: "Депозит подтверждён! 🚀",
-    modal8Desc: "Полный доступ открыт: безлимитные сигналы в любое время.",
+    modal8Title: "Пополнение подтверждено! ⚡",
+    modal8Desc: "Энергия начислена. Приятной торговли!",
     closedToast: "Актив закрыт. Откроется: {t}",
     closingSoon: "Рынок закроется через {n} мин — выберите таймфрейм короче или другой актив.",
     assetSwitched: "{a} сейчас закрыт — выбран {b}",
@@ -427,6 +431,10 @@ var I18N = {
     demoNote: "Круглосуточная поддержка"
   },
  en:{
+    navEnergy: "Energy", energyUnit: "signals", energyEmpty: "Top up to continue", energyUntil: "Unlimited until {d}",
+    energyBalance: "Your balance", energyRule: "1 signal = 1 ⚡. 1 ⚡ = ${price}. Top up any amount — energy is credited proportionally.",
+    energyUnl30: "Unlimited 30 days", energyTopUpTo: "Top up ${usd}", energyTopUpBtn: "Top up energy", freeToday: "Free today",
+    gateEnTitle: "Out of energy", gateEnSub: "Buy energy to keep getting signals. Free signals reset tomorrow.",
     navProfile: "Profile", navHistory: "History", navSignals: "Signals", navAi: "Assistant", navSupport: "Support",
     myProfile: "My Profile", subscription: "Subscription", notReg: "Not registered",
     stTotal: "Total", stTaken: "Taken", stSkipped: "Skipped",
@@ -456,7 +464,7 @@ var I18N = {
     modal3Desc: "Pattern calculation: Andromeda AI activated",
     modal3Item1: "3 free signals",
     modal3Item2: "After signing up on PocketOption — 1 signal per day",
-    modal3Item3: "Unlimited after your first deposit",
+    modal3Item3: "Energy for every deposit: the bigger the deposit, the more signals",
     modal3Next: "How does it work? &rarr;",
     modal4Title: "How does it work? 🤝",
     modal4Desc: "And what gets recorded",
@@ -476,16 +484,16 @@ var I18N = {
     modal6Submit: "Submit for verification &rarr;",
     modalContactSupport: "Contact Support",
     modal7Title: "Registration Successful! ✅",
-    modal7Desc: "Account confirmed. You get 1 free signal per day. After a deposit you get full access with unlimited signals.",
+    modal7Desc: "Account confirmed. You get 1 free signal per day. Top up to get energy for more signals.",
     modal7MinDep: "Minimum deposit:",
     modal7Bonus: "—",
     modal7DepBtn: "$ Top up balance",
     modal7CheckBtn: "Check balance",
     quotaLeft: "Free attempts left:",
-    gateTitle: "Free signals used up. Sign up on PocketOption and top up to unlock unlimited",
+    gateTitle: "Free signals used up. Sign up on PocketOption — then 1 free signal per day",
     gateSub: "Signing up on PocketOption takes about a minute. The no-signup limit resets tomorrow.",
     accTitleFree: "Free signals",
-    accDescFree: "3 free signals. After registration and deposit - unlimited.",
+    accDescFree: "3 free signals. After registration: 1 free signal per day, and Energy for deposits.",
     accTitleReg: "Registration Confirmed",
     accDescReg: "Unlimited signals unlocked. For comfortable trading, top up your deposit with $11 or more.",
     accTitleDep: "Deposit Confirmed",
@@ -502,8 +510,8 @@ var I18N = {
     statusUpdated: "Status updated",
     statusSame: "No changes yet",
     regOkTitle: "Registration successful ✅",
-    regOkDesc: "Signals left today: {n} of {m}. After a deposit you get full access with unlimited signals.",
-    depNeedDesc: "Today's free signals are used up. After a deposit you get full access with unlimited signals.",
+    regOkDesc: "Free signals left today: {n} of {m}.",
+    depNeedDesc: "Today's free signals are used up. Top up your energy.",
     depOffer: "Minimum deposit for signal access is ${min} USD.",
     depTopUp: "Top up account",
     depCheckBtn: "I've topped up — check",
@@ -512,8 +520,8 @@ var I18N = {
     quotaUnlimited: "Unlimited signals",
     gateDepTitle: "Today's free signals are used up",
     gateDepSub: "Top up your account to unlock full access with unlimited signals.",
-    modal8Title: "Deposit confirmed! 🚀",
-    modal8Desc: "Full access unlocked: unlimited signals any time.",
+    modal8Title: "Deposit confirmed! ⚡",
+    modal8Desc: "Energy credited. Happy trading!",
     closedToast: "Asset is closed. Opens: {t}",
     closingSoon: "The market closes in {n} min — pick a shorter timeframe or another asset.",
     assetSwitched: "{a} is closed now — switched to {b}",
@@ -577,7 +585,7 @@ var S={
   openMenu:null,
   assetSearch:"",
   poId:"",
-  registered: false, unlimited: false,
+  registered: false, unlimited: false, energy: 0, unlimitedUntil: null, energyPerUsd: 5, energyMinUsd: 10, waitUntil: 0, pick: 1,
   offer: {minDeposit:11, recDeposit:11, promoCode:'SIG10', promoBonusPct:60, regFreeLimit:5, freeLimit:3},
   loaded: false, authError: false, netFail: false,
   srv: null, freeLeft: null, freeLimit: 3, partnerUrl: "", busy: false,
@@ -652,11 +660,15 @@ function applyServer(b){
   S.poId = b.traderId || "";
   S.freeLeft = b.freeLeft;
   S.freeLimit = b.freeLimit || 3;
+  S.energy = Number(b.energy || 0);
+  S.unlimitedUntil = b.unlimitedUntil || null;
+  if(b.energyPerUsd) S.energyPerUsd = b.energyPerUsd;
   if(b.offer) S.offer = b.offer;
 }
 function track(action, details){ api("/api/track", {method:"POST", body:{action:action, details:details||null}}).catch(function(){}); }
 function freeLeft(){ return S.freeLeft == null ? 0 : S.freeLeft; }
-function isGated(){ return !S.unlimited && freeLeft() === 0 && S.ph === "idle"; }
+function isGated(){ return !S.unlimited && freeLeft() === 0 && S.energy <= 0 && S.ph === "idle"; }
+function fmtD(ms){ var d = new Date(ms + S.tzOff*60000); return pad2(d.getUTCDate()) + "." + pad2(d.getUTCMonth()+1); }
 
 function openExternal(u){
   try{ if(window.Telegram && Telegram.WebApp && Telegram.WebApp.openLink){ Telegram.WebApp.openLink(u); return; } }catch(e){}
@@ -667,26 +679,28 @@ function openExternal(u){
    deposited we keep asking the server. The moment `ftd` arrives the banner disappears and signals become unlimited. */
 var POLL = null;
 function stopPolling(){ if(POLL){ clearInterval(POLL); POLL = null; } }
-function startPolling(){ stopPolling(); POLL = setInterval(function(){ if(!document.hidden) checkStatus(false); }, 6000); }
+function startPolling(){ stopPolling(); POLL = setInterval(function(){
+  if(S.registered && S.waitUntil && Date.now() > S.waitUntil){ stopPolling(); return; }
+  if(!document.hidden) checkStatus(false);
+}, 6000); }
 function syncPolling(){
-  if(S.unlimited){ stopPolling(); return; }
-  if(S.loaded && S.registered && !POLL) startPolling();
+  if(S.loaded && S.registered && S.waitUntil > Date.now() && !POLL) startPolling();
 }
 function checkStatus(manual){
   return api("/api/me").then(function(r){
     if(r.status === 401){ S.authError = true; S.loaded = false; stopPolling(); R(); return; }
     if(r.status !== 200) return;
-    var wasReg = S.registered, wasUnl = S.unlimited, prevLeft = S.freeLeft;
+    var wasReg = S.registered, wasUnl = S.unlimited, prevEn = S.energy, prevLeft = S.freeLeft;
     applyServer(r.body);
-    if(!wasUnl && S.unlimited){            // first deposit confirmed by the partner
-      stopPolling(); hap(); openStep(8); R(); return;
+    if(S.energy > prevEn || (!wasUnl && S.unlimited)){   // пополнение подтверждено партнёром
+      stopPolling(); S.waitUntil = 0; hap(); openStep(8); R(); return;
     }
-    if(!wasReg && S.registered){           // registration confirmed by the partner; keep polling for the deposit
-      hap(); openStep(7); R(); syncPolling(); return;
+    if(!wasReg && S.registered){
+      hap(); openStep(7); R(); return;
     }
     var changed = prevLeft !== S.freeLeft;
     if(changed) R();
-    if(manual) toast(S.registered && !S.unlimited ? t("depNotYet") : (changed ? t("statusUpdated") : t("statusSame")));
+    if(manual) toast(changed ? t("statusUpdated") : t("statusSame"));
   }).catch(function(){ if(manual) toast(t("netError")); });
 }
 function openPartner(){
@@ -706,8 +720,9 @@ function startRegistration(){
 }
 function openDeposit(){
   hap();
+  if(!S.registered){ openStep(3); return; }          // пополнять можно только после регистрации в PocketOption
   api("/api/deposit/start", {method:"POST"}).then(function(r){
-    if(r.status === 200){ openExternal(r.body.url); syncPolling(); }
+    if(r.status === 200){ openExternal(r.body.url); S.waitUntil = Date.now() + 15*60*1000; startPolling(); }
     else if(r.status === 409){ checkStatus(false); }
     else { toast(t("netError")); }
   }).catch(function(){ toast(t("netError")); });
@@ -1189,25 +1204,28 @@ function setLanguage(lang) {
 }
 
 /* The plate on top of the Signals tab. One per funnel stage; after the first deposit it is gone. */
+function energyCard(){
+  var n = S.energy, left = freeLeft(), zero = !S.unlimited && n <= 0;
+  var col = zero ? '#EF4444' : '#D4AF37';
+  var big = S.unlimited ? '∞' : String(n);
+  var sub = S.unlimited ? tp("energyUntil", {d: fmtD(S.unlimitedUntil)}) : (zero ? t("energyEmpty") : t("energyUnit"));
+  var dots = ''; for(var i=0;i<S.freeLimit;i++){ dots += '<span style="width:12px;height:12px;border-radius:50%;border:1.5px solid '+(i<left?'#D4AF37':'#6B786E')+';background:'+(i<left?'#D4AF37':'transparent')+'"></span>'; }
+  return '<div role="button" tabindex="0" aria-label="'+t("navEnergy")+': '+big+'" onclick="hap(\'s\');S.tab=\'a\';track(\'tab_view\',{tab:\'a\'});reset();R()" '
+    +'style="margin-top:14px;display:flex;align-items:center;gap:14px;padding:14px 14px 14px 16px;border-radius:22px;cursor:pointer;'
+    +'background:radial-gradient(120% 140% at 0% 0%,rgba(212,175,55,.20) 0%,rgba(21,36,28,.95) 55%),#15241C;border:1px solid '+(zero?'rgba(239,68,68,.4)':'rgba(212,175,55,.35)')+'">'
+    +'<span style="width:52px;height:52px;border-radius:50%;display:grid;place-items:center;flex:none;background:#1C2E24;border:1px solid '+col+';color:'+col+'">'+ic("zap", 26)+'</span>'
+    +'<span style="flex:1;min-width:0;display:block"><span style="display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9CA89F">'+t("navEnergy")+'</span>'
+    +'<span style="display:flex;align-items:baseline;gap:8px"><span style="font:900 34px/1.1 ui-monospace,Menlo,Consolas,monospace;color:'+col+'">'+big+'</span><span style="font-size:13px;color:#9CA89F">'+sub+'</span></span></span>'
+    +'<span style="width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none;background:linear-gradient(135deg,#D4AF37,#AA7C11);color:#0E1A14">'+ic("plus", 20)+'</span></div>'
+    +'<div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-top:12px;font-size:12px;color:#9CA89F"><span style="display:flex;gap:6px" aria-hidden="true">'+dots+'</span><span>'+t("freeToday")+' <b>'+left+'/'+S.freeLimit+'</b></span></div>';
+}
 function planPlate(){
   var o = S.offer, h = "";
-  if(S.unlimited) return "";
+  if(S.registered) return energyCard();
   h += '<div class="dep-card"><div class="dep-header"><div class="dep-icon">$</div><div>';
-  if(!S.registered){
-    h += '<div class="dep-title">'+t("accTitleFree")+'</div>';
-    h += '<div class="dep-desc">'+tp("accDescFree", {n: o.regFreeLimit})+'</div>';
-    h += '</div></div><div class="dep-btns"><button class="btn" onclick="openStep(3)">'+t("regBtnText")+'</button></div></div>';
-    return h;
-  }
-  var left = freeLeft();
-  h += '<div class="dep-title">'+(left > 0 ? t("regOkTitle") : t("depTitle"))+'</div>';
-  h += '<div class="dep-desc">'+(left > 0 ? tp("regOkDesc", {n: left, m: S.freeLimit}) : t("depNeedDesc"))+'</div>';
-  h += '<div class="dep-desc">'+tp("depOffer", {min: o.minDeposit, rec: o.recDeposit, pct: o.promoBonusPct,
-        code: '<span class="promo-inline" onclick="copyPromo()">'+esc(o.promoCode)+'</span>'})+'</div>';
-  h += '</div></div><div class="dep-btns">';
-  h += '<button class="btn" onclick="openDeposit()">'+ic("dollar-sign", 16)+' '+t("depTopUp")+'</button>';
-  h += '<button class="btn dk" onclick="hap();checkStatus(true)">'+ic("refresh-cw", 14)+' '+t("depCheckBtn")+'</button>';
-  h += '</div></div>';
+  h += '<div class="dep-title">'+t("accTitleFree")+'</div>';
+  h += '<div class="dep-desc">'+tp("accDescFree", {n: o.regFreeLimit})+'</div>';
+  h += '</div></div><div class="dep-btns"><button class="btn" onclick="openStep(3)">'+t("regBtnText")+'</button></div></div>';
   return h;
 }
 
@@ -1230,9 +1248,7 @@ function R(){
       var stg = S.registered ? "registered" : "new";
       if(S.paywallShown !== stg){ S.paywallShown = stg; track("paywall_view", {stage: stg}); }
     }
-    if(S.unlimited){
-      h+='<div class="quota">'+ic("infinity", 14)+' <b>'+t("quotaUnlimited")+'</b></div>';
-    } else if(!gated){
+    if(!S.registered && !gated){
       h+='<div class="quota">'+ic("ticket", 14)+' '+t("quotaLeft")+' <b>'+freeLeft()+'/'+S.freeLimit+'</b></div>';
     }
     if(gated){ h+='<div class="gate"><div class="gate-inner" inert>'; }
@@ -1265,10 +1281,10 @@ function R(){
       h+='<button class="btn sig-go" style="margin-top:12px;" onclick="start()">'+t("getSignalBtn")+'</button>';
       if(gated){
         var gDep = S.registered;
-        h+='</div><div class="gate-overlay">'+ic("lock", 26)
-          +'<div class="gate-title">'+(gDep ? t("gateDepTitle") : tp("gateTitle", {n: S.offer.regFreeLimit}))+'</div>'
-          +'<div class="gate-sub">'+t(gDep ? "gateDepSub" : "gateSub")+'</div>'
-          +(gDep ? '<button class="btn" onclick="openDeposit()">'+ic("dollar-sign", 16)+' '+t("depTopUp")+'</button>'
+        h+='</div><div class="gate-overlay">'+ic(gDep ? "zap" : "lock", 26)
+          +'<div class="gate-title">'+(gDep ? t("gateEnTitle") : tp("gateTitle", {n: S.offer.regFreeLimit}))+'</div>'
+          +'<div class="gate-sub">'+t(gDep ? "gateEnSub" : "gateSub")+'</div>'
+          +(gDep ? '<button class="btn" onclick="hap();S.tab=\'a\';track(\'tab_view\',{tab:\'a\'});reset();R()">'+ic("zap", 16)+' '+t("energyTopUpBtn")+'</button>'
                  : '<button class="btn" onclick="openStep(3)">'+ic("user-plus", 16)+' '+t("regBtnText")+'</button>')
           +'</div></div>';
       }
@@ -1400,23 +1416,23 @@ function R(){
     }
   }
   else if(S.tab=="a"){
-    h+='<h3>'+t("aiTitle")+'</h3>';
-    h+='<div class="chat" style="margin-top:12px;">';
-    h+='<div class="m a">'+t("aiWelcome")+'</div>';
-    S.chat.forEach(function(msg){
-      h+='<div class="m '+msg.role+'">'+msg.text+'</div>';
+    var per = S.energyPerUsd, TIERS = [{usd:10},{usd:20},{usd:50},{usd:100,unl:true}];
+    var big = S.unlimited ? '∞' : String(S.energy);
+    h+='<h3>'+t("navEnergy")+'</h3>';
+    h+='<div class="card center" style="margin-top:12px;"><div class="mute" style="font-size:11px;letter-spacing:.14em;text-transform:uppercase">'+t("energyBalance")+'</div>'
+      +'<div style="font:900 44px/1.1 ui-monospace,Menlo,Consolas,monospace;color:#D4AF37">'+ic("zap", 30)+' '+big+'</div>'
+      +(S.unlimited ? '<div class="mute">'+tp("energyUntil", {d: fmtD(S.unlimitedUntil)})+(S.energy>0 ? ' · +'+S.energy+' ⚡' : '')+'</div>' : '')+'</div>';
+    h+='<div class="mute" style="margin:14px 0 8px">'+tp("energyRule", {price: (1/per).toFixed(2), min: S.offer.minDeposit})+'</div>';
+    TIERS.forEach(function(x, i){
+      var on = S.pick === i;
+      h+='<button role="radio" aria-checked="'+on+'" onclick="hap(\'s\');S.pick='+i+';R()" '
+        +'style="display:grid;grid-template-columns:28px 1fr auto;align-items:center;gap:12px;width:100%;margin-top:8px;padding:14px;border-radius:16px;text-align:left;cursor:pointer;color:inherit;font:inherit;'
+        +'background:#15241C;border:1px solid '+(on?'#D4AF37':'rgba(212,175,55,.22)')+(on?';box-shadow:0 0 18px rgba(212,175,55,.2)':'')+'">'
+        +'<span style="color:#D4AF37">'+ic("zap", 22)+'</span>'
+        +'<span><b>$'+x.usd+'</b></span>'
+        +'<span style="font:800 15px ui-monospace,Menlo,Consolas,monospace;color:#D4AF37">'+(x.unl ? t("energyUnl30") : '+'+Math.floor(x.usd*per)+' ⚡')+'</span></button>';
     });
-    h+='</div>';
-    h+='<div class="chips">';
-    var chips = S.lang=="en"? CH_EN : CH_RU;
-    chips.forEach(function(c){
-      h+='<button onclick="hap();S.chat.push({role:\'u\',text:\''+c[0]+'\'});S.chat.push({role:\'a\',text:\''+c[1]+'\'});R()">'+c[0]+'</button>';
-    });
-    h+='</div>';
-    h+='<div style="display:flex;gap:8px;margin-top:12px;">';
-    h+='<input id="ai-input" placeholder="'+t("aiPlaceholder")+'" style="margin:0;">';
-    h+='<button class="btn" style="width:auto;padding:0 20px;" onclick="var inp=$(\'ai-input\');if(!inp.value)return;S.chat.push({role:\'u\',text:inp.value});var botList=S.lang==\'en\'?BOT_EN:BOT_RU;S.chat.push({role:\'a\',text:botList[Math.floor(Math.random()*botList.length)]});inp.value=\'\';R()">'+t("send")+'</button>';
-    h+='</div>';
+    h+='<button class="btn" style="margin-top:14px" onclick="openDeposit()">'+ic("zap", 16)+' '+tp("energyTopUpTo", {usd: TIERS[S.pick].usd})+'</button>';
   }
   else if(S.tab=="s"){
     h+='<h3>'+t("supTitle")+'</h3>';
@@ -1445,7 +1461,7 @@ function R(){
     <button class="${S.tab=='p'?'on':''}" onclick="hap('s');S.tab='p';track('tab_view',{tab:'p'});reset();R()\">${ic("user")}<span>${t("navProfile")}</span></button>
     <button class="${S.tab=='h'?'on':''}" onclick="hap('s');S.tab='h';track('tab_view',{tab:'h'});reset();R()\">${ic("history")}<span>${t("navHistory")}</span></button>
     <button class="c ${S.tab=='f'?'on':''}" onclick="hap('s');S.tab='f';track('tab_view',{tab:'f'});reset();R()\"><i class="nav-center-icon">${ic("sparkles", 22)}</i><span>${t("navSignals")}</span></button>
-    <button class="${S.tab=='a'?'on':''}" onclick="hap('s');S.tab='a';track('tab_view',{tab:'a'});reset();R()\">${ic("bot")}<span>${t("navAi")}</span></button>
+    <button class="${S.tab=='a'?'on':''}" onclick="hap('s');S.tab='a';track('tab_view',{tab:'a'});reset();R()\">${ic("zap")}<span>${t("navEnergy")}</span></button>
     <button class="${S.tab=='s'?'on':''}" onclick="hap('s');S.tab='s';track('tab_view',{tab:'s'});reset();R()\">${ic("help-circle")}<span>${t("navSupport")}</span></button>
   `;
 
@@ -1467,7 +1483,7 @@ api("/api/me?open=1").then(function(r){
 
 // Coming back from the browser (after registering / depositing): check immediately instead of waiting for the next poll.
 document.addEventListener("visibilitychange", function(){
-  if(!document.hidden && S.loaded){ if(S.registered && !S.unlimited) checkStatus(false); refreshAssets(); }
+  if(!document.hidden && S.loaded){ if(S.registered) checkStatus(false); refreshAssets(); }
 });
 // Keep open/closed states fresh while the app stays open (markets open and close during the session).
 setInterval(function(){ if(S.loaded && !document.hidden) refreshAssets(); }, 30000);
